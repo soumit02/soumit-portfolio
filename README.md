@@ -11,7 +11,7 @@ A modern, responsive, dark-themed portfolio website that presents my projects, r
 
 I am a Computer Science and Engineering graduate from the University of Asia Pacific (CGPA 3.92/4.00), based in Dhaka, Bangladesh. I build AI agent systems, Retrieval-Augmented Generation (RAG) applications and LLM-powered tools using Python, FastAPI, CrewAI, LangChain and ChromaDB.
 
-I also have an Embedded Systems and IoT background. I built an Arduino-based robot that won 2nd Runner-Up at Robo Expo 2.0, delivered two technical workshops as a trainer at eChithi, and presented my Smart-GaitBox research at IEEE MARSCON 2026.
+I also have an Embedded Systems and IoT background. I built an Arduino-based robot that won 2nd Runner-Up at Robo Expo 2.0, delivered two technical workshops as a trainer at eChithi and presented my Smart-GaitBox research at IEEE MARSCON 2026.
 
 I am looking for AI Engineering, Machine Learning, Generative AI and Software Engineering roles.
 

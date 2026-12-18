@@ -2,9 +2,9 @@ export const nav = [["home","Home"],["about","About"],["education","Education"],
 export const education = [
   { title: "B.Sc. in Computer Science and Engineering", place: "University of Asia Pacific, Dhaka", period: "Fall 2021 – Spring 2025", score: "CGPA 3.92/4.00" },
   { title: "Higher Secondary Certificate (Science)", place: "Ideal College, Dhaka", period: "2017 – 2019", score: "GPA 4.33/5.00" } ];
-export const research = { title: "Smart-GaitBox: A Universal IoT Device for FoG Mitigation and Remote Health Monitoring in Parkinson's Disease", venue: "IEEE MARSCON 2026", status: "Presented, Publication Pending", date: "August 2026",
+export const research = { title: "Smart-GaitBox: A Universal IoT Device for FoG Mitigation and Remote Health Monitoring in Parkinson's Disease", venue: "IEEE MARSCON 2026", status: "Published in IEEE Xplore", date: "August 2026",
   text: "An IoT-based device aimed at mitigating Freezing of Gait (FoG), a sudden inability to move forward that affects people with Parkinson's disease, while enabling remote health monitoring.",
-  image: "", certificate: "https://drive.google.com/file/d/1z5_Z8A7vc4WhmM9Clr5B17Pd_i6qt0HZ/view?usp=sharing" };
+  image: "", publication: "https://ieeexplore.ieee.org/document/11823914" };
 export const experience = { role: "System Support Executive (Intern)", org: "eChithi, Bogura, Bangladesh", period: "July 2025 – September 2025",
   points: ["Prepared slides, demonstration kits and practice files for Embedded Systems and IoT training (Arduino UNO, ESP01S)","Created training documentation","Coordinated events and participant communication; evaluated student performance and collected feedback","Introduced structured assessment methods and maintained post-event documentation","Delivered two hands-on workshops as trainer: Fundamentals of Embedded Programming with Arduino UNO (21 Aug 2025) and IoT Application Building Using ESP01S (17 Sep 2025), 2.5 hours each, at University of Asia Pacific"] };
 export const certifications = [

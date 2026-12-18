@@ -40,7 +40,7 @@ export function Projects() {
 }
 export function Research() { const r = research; return (<S id="research" title="Research"><div className={`${card} max-w-4xl`}>
   <p className="text-sm text-accent">{r.venue} · {r.date} · {r.status}</p><h3 className="mt-2 text-xl font-bold">{r.title}</h3><p className="mt-3 text-slate-400">{r.text}</p>
-  {r.image && <img src={r.image} alt="Smart-GaitBox presentation" className="mt-4 rounded-lg" />}<div className="mt-5"><A href={r.certificate}>Presentation Certificate</A></div></div></S>); }
+  {r.image && <img src={r.image} alt="Smart-GaitBox presentation" className="mt-4 rounded-lg" />}<div className="mt-5"><A href={r.publication}>View Publication</A></div></div></S>); }
 export function Experience() { const e = experience; return (<S id="experience" title="Experience"><div className={`${card} max-w-4xl border-l-4 border-l-accent`}>
   <p className="text-sm text-accent">{e.period}</p><h3 className="text-xl font-bold">{e.role}</h3><p className="text-slate-400">{e.org}</p>
   <ul className="mt-4 list-disc space-y-2 pl-5 text-slate-300">{e.points.map((x) => <li key={x}>{x}</li>)}</ul></div></S>); }
